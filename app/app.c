@@ -27,11 +27,21 @@ void app_ui_init(void) {
   gta_booted = 1;
 }
 
-void app_input_only(void) { compat_poll_inputs(); }
+void app_input_only(void) {
+  /* Intentionally empty: main_fm1.c calls app_input_only() in a tight loop
+   * between 60Hz frames. Polling compat_poll_inputs() here would overwrite
+   * compat_btns_prev/compat_keys_prev before app_frame() runs, swallowing
+   * single-frame button_pressed() edges (such as EDIT for the Wi-Fi menu). */
+}
 
 void app_frame(void) {
   if (!gta_booted) return;
   compat_poll_inputs();
+
+  /* Handle Wi-Fi menu encoder/button navigation before loop() clears encoders */
+  if (game_mode == MODE_PAUSE) {
+    mp_menu_input();
+  }
 
   uint32_t prev_ticks = game_ticks;
   cv_begin(240u, 240u, C_BLACK);

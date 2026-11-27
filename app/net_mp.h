@@ -258,9 +258,7 @@ static void mp_tick(void) {
     audio_sfx(SFX_UI);
   }
 
-  if (game_mode == MODE_PAUSE) {
-    mp_menu_input();
-  }
+  /* mp_menu_input() is called in app_frame() before loop() so encoders are not consumed */
 
   /* Quick knob shortcuts during gameplay */
   {
