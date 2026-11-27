@@ -1,4 +1,4 @@
-# FM1_GTA — Network Build (Wi-Fi Multiplayer)
+# FM1_GTA — Wi-Fi P2P Multiplayer
 
 Routerless **2–4 Player Wireless Multiplayer** for **FM1_GTA (Out on Parole)** on the **M-VAVE FM-1**, built on [`charlesvestal/fm1-base`](https://github.com/charlesvestal/fm1-base) using its clean-room open-source Wi-Fi stack (`wifi_stack = "own"`, `wifi_jank = true`).
 
