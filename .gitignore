@@ -1,0 +1,5 @@
+app/build/
+app/web/words/
+base/.toolchain/
+*.o
+__pycache__/

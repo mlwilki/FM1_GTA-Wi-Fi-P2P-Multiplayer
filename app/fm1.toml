@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# FM1_GTA Stage 1 — Local Routerless FM-1-to-FM-1 Wi-Fi Multiplayer (MODE JANK)
+name = "FM1GTA_S1"
+id_prefix = "FM-1_188"
+usb_manufacturer = "mlwilki"
+usb_product = "FM1_GTA S1 JANK"
+title = "FM1_GTA Stage 1 (MODE JANK)"
+author = "mlwilki"
+tagline = "Routerless 2-4 player FM-1 Wi-Fi multiplayer (MODE JANK)"
+description = "Stage 1 Wi-Fi multiplayer build of FM1_GTA (Out on Parole) using fm1-base's open-source MODE JANK ad-hoc 802.11 UDP mesh."
+tags = ["game", "experimental"]
+repo = "https://github.com/mlwilki/FM1_GTA_Stage1_Jank"
+ble = true
+ble_stack = "own"
+wifi = true
+wifi_stack = "own"
+wifi_jank = true
+usb_audio_in = false
+usb_audio_out = false
+licence = "GPL-3.0-only"
+include = ["../src"]
